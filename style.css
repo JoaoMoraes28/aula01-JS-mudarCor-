@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-color: ;
+}
+
+body {
+    display: grid;
+    place-content: center;
+    height: 100dvh;
+}
+
+.container {
+    display: grid;
+    gap: 20px;
+    width: 300px;
+}
+
+.container input {
+    font-size: 2rem;
+    text-align: center;
+}
+
+.container button {
+    padding-block: 8px;
+}
+
+.cor {
+    background-color: var(--bg-color);
+}
